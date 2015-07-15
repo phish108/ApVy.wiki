@@ -1,4 +1,4 @@
-- Tags with the class screen have a data-view attribute for linking the view class. 
+- Tags use the data-view attribute for linking the view class. 
 
 - The data-model attribute would inform the view which models they want to use. 
 
